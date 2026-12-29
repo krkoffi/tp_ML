@@ -63,3 +63,7 @@ pytest -q
 ```
 
 Les tests et l'exécution complète du carnet tournent à chaque push.
+
+## Licence
+
+Code sous licence MIT, voir `LICENSE`. Les images de `SegImg/` et `image_00816.jpg` viennent du jeu de données du TP : la licence ne les couvre pas.
